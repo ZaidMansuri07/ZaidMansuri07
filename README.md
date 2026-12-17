@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f0c29,50:302b63,100:24c6dc&text=Zaid%20Mansuri&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=I%20build%20things%20people%20actually%20use&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Zaid Mansuri"/>
 
@@ -28,14 +28,12 @@ I start from a real annoyance, build the smallest version that works, ship it, a
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://github.com/ZaidMansuri07/Driftime"><img src="https://raw.githubusercontent.com/ZaidMansuri07/Driftime/HEAD/docs/lyrics.png" height="200" alt="Driftime screensaver themes"/></a>
 <h4><a href="https://github.com/ZaidMansuri07/Driftime">Driftime</a></h4>
 A hand-drawn analog clock screensaver for Windows, with a song-lyrics view, a floating widget and a tiny single <code>.exe</code>.
 <br/><br/>
 <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#"/>
 </td>
 <td width="50%" valign="top" align="center">
-<a href="https://github.com/ZaidMansuri07/spotify-lyrics-rpc"><img src="https://raw.githubusercontent.com/ZaidMansuri07/spotify-lyrics-rpc/HEAD/docs/screenshot.png" height="200" alt="spotify-lyrics-rpc app"/></a>
 <h4><a href="https://github.com/ZaidMansuri07/spotify-lyrics-rpc">spotify-lyrics-rpc</a></h4>
 The lyric you're hearing becomes your Discord status, timed to the music. Windows and Android.
 <br/><br/>
@@ -44,14 +42,12 @@ The lyric you're hearing becomes your Discord status, timed to the music. Window
 </tr>
 <tr>
 <td valign="top" align="center">
-<a href="https://github.com/ZaidMansuri07/ahmedabad-metro-app"><img src="https://raw.githubusercontent.com/ZaidMansuri07/ahmedabad-metro-app/HEAD/docs/screenshots/dashboard.png" height="200" alt="Ahmedabad Metro app dashboard"/></a>
 <h4><a href="https://github.com/ZaidMansuri07/ahmedabad-metro-app">ahmedabad-metro-app</a></h4>
 Ahmedabad Metro in your pocket: OTP login, journey planner, live train status, QR tickets and trip insights.
 <br/><br/>
 <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/>
 </td>
 <td valign="top" align="center">
-<a href="https://github.com/ZaidMansuri07/phone-guard-android"><img src="https://raw.githubusercontent.com/ZaidMansuri07/phone-guard-android/HEAD/docs/screenshots/home.png" height="200" alt="Phone Guard app home screen"/></a>
 <h4><a href="https://github.com/ZaidMansuri07/phone-guard-android">phone-guard-android</a></h4>
 Final-year anti-theft app that records evidence and helps you get a stolen phone back.
 <br/><br/>
@@ -60,14 +56,12 @@ Final-year anti-theft app that records evidence and helps you get a stolen phone
 </tr>
 <tr>
 <td valign="top" align="center">
-<a href="https://github.com/ZaidMansuri07/lj-campus-navigator"><img src="https://raw.githubusercontent.com/ZaidMansuri07/lj-campus-navigator/HEAD/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" height="110" alt="Campus Navigator app icon"/></a>
 <h4><a href="https://github.com/ZaidMansuri07/lj-campus-navigator">lj-campus-navigator</a></h4>
 3D campus map with walking navigation for LJ University, on web and Android. Walk around in 3D mode.
 <br/><br/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
 </td>
 <td valign="top" align="center">
-<a href="https://github.com/ZaidMansuri07/marginal-paw"><img src="https://img.shields.io/badge/Kaggle-AI%20Fur%20Good-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle hackathon entry"/></a>
 <h4><a href="https://github.com/ZaidMansuri07/marginal-paw">marginal-paw</a></h4>
 Helps Malaysian shelters raise money for the pets who wait longest. Free, runs in the browser. Built for Kaggle's PetFinder.my AI Fur Good hackathon.
 <br/><br/>
