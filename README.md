@@ -1,31 +1,138 @@
-# Hey, I'm Zaid Mansuri 👋
+<div align="center">
 
-Software engineering student from Gujarat, India. I build machine learning models, mobile and web apps, and Minecraft mods.
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f0c29,50:302b63,100:24c6dc&text=Zaid%20Mansuri&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=I%20build%20things%20people%20actually%20use&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Zaid Mansuri"/>
 
-## What I work with
+<a href="https://github.com/ZaidMansuri07">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=24C6DC&center=true&vCenter=true&width=640&lines=Software+engineering+student+%C2%B7+Gujarat%2C+India;I+ship+apps%2C+not+just+tutorials;Flutter+%C2%B7+Kotlin+%C2%B7+Python+%C2%B7+C%23;Currently+building+something+for+animal+shelters+%F0%9F%90%BE" alt="Typing intro"/>
+</a>
 
-- **Languages:** Python, Java, Dart, JavaScript, HTML/CSS
-- **Data science & ML:** pandas, scikit-learn, regression modelling, Jupyter
-- **Apps & backend:** Flutter, Supabase, Spring Boot, Thymeleaf, MySQL
-- **Minecraft:** Forge and Fabric mods and modpacks
+<br/>
 
-## Projects
+![Projects](https://img.shields.io/badge/projects%20built-10-24c6dc?style=for-the-badge&labelColor=0f0c29)
+![Active](https://img.shields.io/badge/last%20push-this%20week-302b63?style=for-the-badge&labelColor=0f0c29)
+![Open to work](https://img.shields.io/badge/open%20to-collabs%20%26%20internships-2ea043?style=for-the-badge&labelColor=0f0c29)
 
-| Project | What it is | Stack |
-|---|---|---|
-| [flight-price-prediction](https://github.com/ZaidMansuri07/flight-price-prediction) | Predicts Indian domestic airfares. Multiple linear regression reached R² 0.91 on the test set. | Python, scikit-learn, Jupyter |
-| [DrinkWaterRN](https://github.com/ZaidMansuri07/DrinkWaterRN) | Android water tracker with OTP login, reminders planned around your daily routine, and BMI profile. | Flutter, Supabase |
-| [GearNation](https://github.com/ZaidMansuri07/GearNation-SpringBoot-Project) | Car showcase site with user accounts and an admin dashboard (full CRUD). | Spring Boot, Thymeleaf, MySQL |
+</div>
 
-## Currently learning
+---
 
-- Deep learning architectures
-- MLOps and deploying models
-- Minecraft mod performance and best practices
+### ⚡ The short version
 
-## Get in touch
+Most student portfolios are one to-do app and a calculator. Mine are things I wanted to exist: a screensaver that is a hand-drawn clock, an app that shows your Spotify lyric as your Discord status, a 3D map of my own campus, and a free tool that helps animal shelters raise money.
 
-Open to collaborating on Minecraft mods or data/ML projects.
+I start from a real annoyance, build the smallest version that works, ship it, and then make it better.
 
-- LinkedIn: [zaidmansuri07](https://www.linkedin.com/in/zaidmansuri07/)
-- Discord: djo022.dc
+---
+
+### 🚀 Latest builds
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🐾 [marginal-paw](https://github.com/ZaidMansuri07/marginal-paw)
+**Helps Malaysian shelters raise money for the pets who wait longest.**
+Free, runs in the browser. Built for Kaggle's PetFinder.my *AI Fur Good* hackathon.
+`Python`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🕰️ [Driftime](https://github.com/ZaidMansuri07/Driftime)
+**A hand-drawn analog clock screensaver for Windows**, with a song-lyrics view, a floating widget and a tiny single `.exe`.
+`C#`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+#### 🗺️ [lj-campus-navigator](https://github.com/ZaidMansuri07/lj-campus-navigator)
+**3D campus map with walking navigation** for LJ University, on web and Android. Walk around in 3D mode.
+`JavaScript`
+
+</td>
+<td valign="top">
+
+#### 🎧 [spotify-lyrics-rpc](https://github.com/ZaidMansuri07/spotify-lyrics-rpc)
+**The lyric you're hearing becomes your Discord status**, timed to the music. Windows and Android.
+`Python`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+#### 🚇 [ahmedabad-metro-app](https://github.com/ZaidMansuri07/ahmedabad-metro-app)
+**Ahmedabad Metro in your pocket**: OTP login, journey planner, live train status, QR tickets and trip insights.
+`Flutter`
+
+</td>
+<td valign="top">
+
+#### 🔐 [phone-guard-android](https://github.com/ZaidMansuri07/phone-guard-android)
+**Final-year anti-theft app** that records evidence and helps you get a stolen phone back.
+`Kotlin`
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>🧪 More: data science and full-stack work</b> (click to open)</summary>
+<br/>
+
+- 🏫 **[college-resource-management](https://github.com/ZaidMansuri07/college-resource-management)**: rooms, labs, bookings, timetables and attendance in one system. `PHP` `MySQL`
+- ✈️ **[flight-price-prediction](https://github.com/ZaidMansuri07/flight-price-prediction)**: Indian domestic airfares predicted with regression, R² 0.91. `Python` `scikit-learn`
+- 🚗 **[GearNation](https://github.com/ZaidMansuri07/GearNation-SpringBoot-Project)**: car showcase site with accounts and an admin dashboard. `Spring Boot`
+- 💧 **[DrinkWaterRN](https://github.com/ZaidMansuri07/DrinkWaterRN)**: water tracker with routine-based reminders and a BMI profile. `Flutter` `Supabase`
+
+</details>
+
+---
+
+### 🧰 Toolbox
+
+<div align="center">
+
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+
+</div>
+
+---
+
+### 🎯 Right now
+
+- 🔭 Shipping **marginal-paw** for the hackathon
+- 🌱 Learning deep learning architectures and how to deploy models (MLOps)
+- 🤝 Want a co-builder for an ML, mobile or Minecraft-mod project? **My inbox is open.**
+
+---
+
+<div align="center">
+
+### 💬 Got an idea you keep putting off? Tell me. I'll tell you if I can build it.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-zaidmansuri07-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zaidmansuri07)
+[![Email](https://img.shields.io/badge/Email-mozaidmansuri07@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mozaidmansuri07@gmail.com)
+![Discord](https://img.shields.io/badge/Discord-djo022.dc-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=ZaidMansuri07&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=24c6dc&icon_color=24c6dc&text_color=c9d1d9" height="150" alt="GitHub stats"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ZaidMansuri07&theme=tokyonight&hide_border=true&background=0f0c29&ring=24c6dc&fire=24c6dc&currStreakLabel=24c6dc" height="150" alt="Streak"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:24c6dc,50:302b63,100:0f0c29&section=footer" width="100%" alt=""/>
+
+</div>
